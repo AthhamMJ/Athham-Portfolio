@@ -1,0 +1,335 @@
+{
+  "meta": {
+    "siteTitle": "Alex Morgan — Creative Director & Product Designer",
+    "siteDescription": "Independent creative director and product designer crafting distinctive digital products, brand systems, and editorial web experiences.",
+    "favicon": "/placeholders/favicon.svg",
+    "copyrightName": "Alex Morgan Studio",
+    "copyrightYear": "2026",
+    "footerAdminLabel": "Admin",
+    "footerNote": "Designed for clarity, built for speed."
+  },
+  "theme": {
+    "accentColor": "#DC2626"
+  },
+  "topBar": {
+    "roleLinePrimary": "Creative Director",
+    "roleLineSecondary": "Product Designer",
+    "isAvailable": true,
+    "availableLabel": "Available for Q1 2027 projects",
+    "unavailableLabel": "Currently booked — waitlist open"
+  },
+  "hero": {
+    "backgroundWord": "PORTFOLIO",
+    "greeting": "Hello, I'm",
+    "firstName": "ALEX",
+    "lastName": "MORGAN",
+    "subtitle": "Multidisciplinary Designer & Brand Architect",
+    "bio": "I partner with ambitious founders and product teams to transform complex ideas into unmistakable digital identities, tactile web platforms, and scalable design systems.",
+    "locationLabel": "Based in Portland, Oregon · Working worldwide",
+    "calloutEyebrow": "Selected Focus",
+    "calloutText": "Editorial web platforms, design systems & product launches",
+    "portraitImage": "/placeholders/hero-portrait.svg",
+    "portraitAlt": "Stylized monochrome studio portrait of Alex Morgan",
+    "stats": [
+      {
+        "id": "stat-years",
+        "value": "10+",
+        "label": "Years of practice"
+      },
+      {
+        "id": "stat-projects",
+        "value": "64",
+        "label": "Shipped engagements"
+      },
+      {
+        "id": "stat-retention",
+        "value": "94%",
+        "label": "Repeat client rate"
+      }
+    ]
+  },
+  "projectsSection": {
+    "eyebrow": "Archive 2023–2026",
+    "heading": "Selected Projects",
+    "viewAllLabel": "View All Projects",
+    "allProjectsModalTitle": "All Projects",
+    "allProjectsModalSubtitle": "Complete archive of recent product, brand, and editorial engagements.",
+    "closeLabel": "Close",
+    "roleLabel": "Role",
+    "clientLabel": "Client",
+    "yearLabel": "Year",
+    "toolsLabel": "Tools",
+    "liveLinkLabel": "Visit Live Project",
+    "emptyStateLabel": "No projects added yet.",
+    "projects": [
+      {
+        "id": "proj-northbound",
+        "index": "01",
+        "title": "Northbound Audio",
+        "category": "Product & Web Design",
+        "year": "2026",
+        "role": "Lead Product Designer",
+        "client": "Northbound Acoustics Ltd.",
+        "summary": "A flagship storefront and acoustic configurator for studio reference monitors.",
+        "description": "Northbound needed an online launch experience worthy of their flagship anodized studio monitors. I directed the visual language, built an interactive room-response comparison flow, and architected a modular storefront component library that lifted pre-order conversion by 38% during launch week.",
+        "tools": ["Figma", "Next.js", "Tailwind CSS", "Motion"],
+        "coverImage": "/placeholders/project-01.svg",
+        "coverImageAlt": "Northbound Audio hardware storefront interface mockup",
+        "gallery": [
+          {
+            "url": "/placeholders/project-01.svg",
+            "alt": "Northbound Audio desktop storefront layout"
+          },
+          {
+            "url": "/placeholders/project-04.svg",
+            "alt": "Northbound acoustic calibration controls"
+          }
+        ],
+        "liveUrl": "https://northbound.example.com",
+        "featured": true
+      },
+      {
+        "id": "proj-kestrel",
+        "index": "02",
+        "title": "Kestrel Press",
+        "category": "Editorial Identity",
+        "year": "2026",
+        "role": "Creative Director",
+        "client": "Kestrel Publishing House",
+        "summary": "Digital monograph system and subscription journal for independent architecture.",
+        "description": "Designed as a quiet counterpoint to noisy news feeds, Kestrel Press pairs disciplined typographic grids with generous plate photography. The deliverable included print-to-web grid tokens, subscriber reading preferences, and an archival index covering over 180 essays.",
+        "tools": ["Figma", "TypeScript", "Editorial Systems", "Storybook"],
+        "coverImage": "/placeholders/project-02.svg",
+        "coverImageAlt": "Kestrel Press editorial publication grid layout",
+        "gallery": [
+          {
+            "url": "/placeholders/project-02.svg",
+            "alt": "Kestrel Press cover monograph composition"
+          },
+          {
+            "url": "/placeholders/project-05.svg",
+            "alt": "Kestrel Press typographic hierarchy specimen"
+          }
+        ],
+        "liveUrl": "https://kestrelpress.example.com",
+        "featured": true
+      },
+      {
+        "id": "proj-solstice",
+        "index": "03",
+        "title": "Solstice Field",
+        "category": "Mobile App & System",
+        "year": "2025",
+        "role": "Principal Designer",
+        "client": "Solstice Outdoor Gear",
+        "summary": "Offline trail journal and elevation companion built for harsh alpine light.",
+        "description": "Crafted for gloved hands and bright snow glare, Solstice Field prioritizes high-contrast legibility and one-thumb route bookmarking. I led user research across 22 hikers, established the iconography suite, and handed off production-ready iOS and Android design tokens.",
+        "tools": ["Figma", "SwiftUI Specs", "Prototyping", "Field Research"],
+        "coverImage": "/placeholders/project-03.svg",
+        "coverImageAlt": "Solstice Field mobile trail interface preview",
+        "gallery": [
+          {
+            "url": "/placeholders/project-03.svg",
+            "alt": "Solstice Field mobile screen composition"
+          }
+        ],
+        "liveUrl": "https://solstice.example.com",
+        "featured": true
+      },
+      {
+        "id": "proj-meridian",
+        "index": "04",
+        "title": "Meridian Synth",
+        "category": "Interface Direction",
+        "year": "2025",
+        "role": "UI Director",
+        "client": "Meridian Instruments",
+        "summary": "Tactile desktop companion interface for a hybrid analog synthesizer.",
+        "description": "Meridian required a zero-latency patch librarian and modulation visualizer that felt physically connected to brushed aluminum knobs. We replaced cluttered tab trees with a crisp single-plane matrix inspired by classic broadcast consoles.",
+        "tools": ["Figma", "Web Audio", "Design Tokens", "React"],
+        "coverImage": "/placeholders/project-04.svg",
+        "coverImageAlt": "Meridian Synth console modulation interface",
+        "gallery": [
+          {
+            "url": "/placeholders/project-04.svg",
+            "alt": "Meridian Synth interface controls"
+          }
+        ],
+        "liveUrl": "https://meridian.example.com",
+        "featured": true
+      },
+      {
+        "id": "proj-harbor",
+        "index": "05",
+        "title": "Harbor Ledger",
+        "category": "Brand & SaaS Design",
+        "year": "2024",
+        "role": "Product & Brand Lead",
+        "client": "Harbor Financial Tools",
+        "summary": "Treasury reporting workspace built for boutique design studios and agencies.",
+        "description": "Independent studios rarely need enterprise accounting bloat. Harbor Ledger strips cash-flow forecasting down to clear quarterly runways, invoice pacing, and client profitability snapshots wrapped in a composed visual language.",
+        "tools": ["Figma", "Tailwind CSS", "Design Systems", "SQLite Prototype"],
+        "coverImage": "/placeholders/project-05.svg",
+        "coverImageAlt": "Harbor Ledger typography and financial system preview",
+        "gallery": [
+          {
+            "url": "/placeholders/project-05.svg",
+            "alt": "Harbor Ledger dashboard cards"
+          }
+        ],
+        "liveUrl": "https://harborledger.example.com",
+        "featured": true
+      },
+      {
+        "id": "proj-veloce",
+        "index": "06",
+        "title": "Atelier Veloce",
+        "category": "Campaign & Web",
+        "year": "2024",
+        "role": "Art Director",
+        "client": "Atelier Veloce Cycles",
+        "summary": "Custom steel frame showcase with geometry specs and build reservations.",
+        "description": "Built for a small-batch bicycle builder, the site balances dramatic studio framing with clear engineering tables for tube gauges, geometry angles, and custom paint finishes, streamlining deposit bookings from inquiry to fabrication.",
+        "tools": ["Figma", "Next.js", "Vercel", "Art Direction"],
+        "coverImage": "/placeholders/project-06.svg",
+        "coverImageAlt": "Atelier Veloce geometry blueprint showcase",
+        "gallery": [
+          {
+            "url": "/placeholders/project-06.svg",
+            "alt": "Atelier Veloce technical frame showcase"
+          }
+        ],
+        "liveUrl": "https://atelierveloce.example.com",
+        "featured": true
+      }
+    ]
+  },
+  "threeColumnSection": {
+    "educationHeading": "Education",
+    "skillsHeading": "Core Skills",
+    "processEyebrow": "How I Work",
+    "processHeading": "Work Process",
+    "education": [
+      {
+        "id": "edu-1",
+        "period": "2014 – 2016",
+        "degree": "M.Des. Interaction Design",
+        "institution": "Pacific Northwest College of Art",
+        "detail": "Thesis focused on typographic clarity in real-time instrument interfaces."
+      },
+      {
+        "id": "edu-2",
+        "period": "2010 – 2014",
+        "degree": "B.A. Graphic & Visual Communication",
+        "institution": "University of Washington",
+        "detail": "Graduated with honors in editorial systems and print production."
+      },
+      {
+        "id": "edu-3",
+        "period": "2021",
+        "degree": "Executive Program in Design Leadership",
+        "institution": "Copenhagen Institute of Interaction",
+        "detail": "Intensive workshop on cross-functional product governance."
+      }
+    ],
+    "skills": [
+      { "id": "sk-1", "name": "Art Direction", "category": "Brand" },
+      { "id": "sk-2", "name": "Product Design", "category": "UX" },
+      { "id": "sk-3", "name": "Design Systems", "category": "Systems" },
+      { "id": "sk-4", "name": "Editorial Typography", "category": "Brand" },
+      { "id": "sk-5", "name": "Next.js & React", "category": "Engineering" },
+      { "id": "sk-6", "name": "TypeScript", "category": "Engineering" },
+      { "id": "sk-7", "name": "Tailwind CSS", "category": "Engineering" },
+      { "id": "sk-8", "name": "Interactive Prototyping", "category": "UX" },
+      { "id": "sk-9", "name": "Brand Strategy", "category": "Brand" },
+      { "id": "sk-10", "name": "Accessibility Audits", "category": "UX" }
+    ],
+    "processSteps": [
+      {
+        "id": "proc-1",
+        "number": "01",
+        "title": "Discovery & Framing",
+        "description": "Audit existing materials, interview stakeholders, and define sharp success criteria before drawing a single pixel.",
+        "icon": "compass"
+      },
+      {
+        "id": "proc-2",
+        "number": "02",
+        "title": "Visual Architecture",
+        "description": "Establish typographic hierarchy, color tokens, and layout rhythms through rapid editorial prototypes.",
+        "icon": "layers"
+      },
+      {
+        "id": "proc-3",
+        "number": "03",
+        "title": "Design & Craft",
+        "description": "Produce high-resolution screens, responsive breakpoints, motion timings, and reusable component libraries.",
+        "icon": "pen-tool"
+      },
+      {
+        "id": "proc-4",
+        "number": "04",
+        "title": "Build & Launch",
+        "description": "Ship directly in production code or partner closely with engineers through QA, performance tuning, and handoff.",
+        "icon": "rocket"
+      }
+    ],
+    "quoteCard": {
+      "eyebrow": "Studio Philosophy",
+      "quote": "Good design removes every ounce of friction until only clarity, tension, and confidence remain.",
+      "signature": "Alex Morgan",
+      "roleLabel": "Independent Director",
+      "ctaLabel": "Start a conversation",
+      "ctaUrl": "#contact"
+    }
+  },
+  "contactSection": {
+    "eyebrow": "Get In Touch",
+    "heading": "Let's build something sharp together.",
+    "description": "Whether you are launching a flagship product, refreshing a design system, or shaping a brand from scratch, I keep my schedule limited to two clients per quarter.",
+    "availabilityButtonLabel": "Book an Intro Call",
+    "availabilityButtonUrl": "mailto:hello@alexmorgan.example.com?subject=Project%20Inquiry",
+    "copyHintLabel": "Copy",
+    "copiedLabel": "Copied",
+    "emailLabel": "Email",
+    "email": "hello@alexmorgan.example.com",
+    "websiteLabel": "Website",
+    "websiteDisplay": "alexmorgan.example.com",
+    "websiteUrl": "https://alexmorgan.example.com",
+    "phoneLabel": "Phone",
+    "phone": "+1 (503) 555-0194",
+    "locationLabel": "Location",
+    "location": "Portland, OR · Pacific Time (UTC−8)",
+    "socialsHeading": "Elsewhere",
+    "socials": [
+      {
+        "id": "soc-1",
+        "label": "X / Twitter",
+        "handle": "@alexmorgan",
+        "url": "https://x.com/example"
+      },
+      {
+        "id": "soc-2",
+        "label": "LinkedIn",
+        "handle": "in/alexmorgan",
+        "url": "https://linkedin.com/in/example"
+      },
+      {
+        "id": "soc-3",
+        "label": "GitHub",
+        "handle": "@alexmorgan",
+        "url": "https://github.com/example"
+      },
+      {
+        "id": "soc-4",
+        "label": "Read.cv",
+        "handle": "read.cv/alexmorgan",
+        "url": "https://read.cv/example"
+      }
+    ],
+    "workspaceImage": "/placeholders/workspace.svg",
+    "workspaceAlt": "Alex Morgan minimalist dark studio desk setup",
+    "workspaceOverlayTitle": "Portland Studio",
+    "workspaceOverlaySubtitle": "Accepting select commissions for Q1 2027"
+  }
+}

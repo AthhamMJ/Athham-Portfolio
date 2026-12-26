@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#111111"/>
+  <rect x="0" y="0" width="800" height="500" fill="url(#bg1)"/>
+  <defs>
+    <radialGradient id="bg1" cx="72%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#27272A" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Editorial grid -->
+  <path d="M80 0V500M720 0V500M0 72H800M0 428H800" stroke="#262626" stroke-width="1" stroke-dasharray="4 6"/>
+  <!-- Studio Monitor Speaker Mockup -->
+  <rect x="200" y="96" width="400" height="308" rx="18" fill="#18181B" stroke="#3F3F46" stroke-width="1.5"/>
+  <rect x="228" y="124" width="166" height="252" rx="12" fill="#0F0F11" stroke="#27272A"/>
+  <circle cx="311" cy="196" r="36" fill="#18181B" stroke="#52525B" stroke-width="2"/>
+  <circle cx="311" cy="196" r="14" fill="#DC2626"/>
+  <circle cx="311" cy="306" r="52" fill="#18181B" stroke="#3F3F46" stroke-width="2"/>
+  <circle cx="311" cy="306" r="24" fill="#27272A"/>
+  <circle cx="311" cy="306" r="8" fill="#0A0A0A"/>
+  <!-- UI Spec Panel -->
+  <rect x="424" y="124" width="148" height="24" rx="4" fill="#27272A"/>
+  <rect x="424" y="168" width="108" height="10" rx="3" fill="#3F3F46"/>
+  <rect x="424" y="188" width="136" height="10" rx="3" fill="#27272A"/>
+  <path d="M424 274C450 240 478 286 504 248C526 218 548 264 572 232" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M424 294H572M424 316H532" stroke="#3F3F46" stroke-width="2"/>
+  <rect x="424" y="340" width="96" height="32" rx="6" fill="#F5F5F5"/>
+  <text x="472" y="361" text-anchor="middle" fill="#0A0A0A" font-family="Inter, sans-serif" font-size="11" font-weight="700">LISTEN</text>
+  <text x="96" y="468" fill="#737373" font-family="Inter, sans-serif" font-size="11" letter-spacing="2">NORTHBOUND · REFERENCE 01</text>
+</svg>

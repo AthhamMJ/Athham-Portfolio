@@ -1,0 +1,6 @@
+{
+  "name": "Alex Morgan — Editorial Portfolio",
+  "description": "Resellable dark editorial portfolio template with Next.js App Router, Vercel Blob storage, customizable accent theming, and a built-in /admin CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
