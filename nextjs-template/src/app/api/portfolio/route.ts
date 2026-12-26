@@ -1,6 +1,6 @@
 import { revalidateTag } from 'next/cache';
 import { NextResponse, type NextRequest } from 'next/server';
-import { portfolioSchema } from '@root/src/lib/schema';
+import { portfolioSchema } from '@/lib/schema';
 import { isRequestAuthenticated, verifySameOrigin } from '@/lib/auth';
 import {
   PORTFOLIO_CACHE_TAG,

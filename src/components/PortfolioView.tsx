@@ -1,3 +1,5 @@
+'use client';
+
 import { useEffect, useState, type CSSProperties } from 'react';
 import { ArrowUpRight, Check, Copy, MapPin } from 'lucide-react';
 import type { PortfolioData, ProjectItem } from '../lib/schema';

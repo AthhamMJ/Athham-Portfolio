@@ -9,12 +9,12 @@
     "lint": "tsc --noEmit"
   },
   "dependencies": {
-    "@vercel/blob": "^1.1.0",
+    "@vercel/blob": "^3.0.1",
     "lucide-react": "^0.546.0",
     "next": "^16.0.0",
     "react": "^19.0.1",
     "react-dom": "^19.0.1",
-    "zod": "^3.25.0"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.0",

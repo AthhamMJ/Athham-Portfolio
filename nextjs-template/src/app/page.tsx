@@ -1,4 +1,4 @@
-import { PortfolioView } from '@root/src/components/PortfolioView';
+import { PortfolioView } from '@/components/PortfolioView';
 import { getPortfolio } from '@/lib/blob-storage';
 
 export default async function HomePage() {

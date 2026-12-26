@@ -1,8 +1,8 @@
 'use client';
 
 import { useRouter } from 'next/navigation';
-import { AdminPage } from '@root/src/components/AdminPage';
-import type { PortfolioData } from '@root/src/lib/schema';
+import { AdminPage } from '@/components/AdminPage';
+import type { PortfolioData } from '@/lib/schema';
 
 export function AdminClientShell({
   initialData,

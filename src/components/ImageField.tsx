@@ -1,3 +1,5 @@
+'use client';
+
 import { useRef, useState, type DragEvent } from 'react';
 import { upload } from '@vercel/blob/client';
 import { RotateCcw, Upload } from 'lucide-react';

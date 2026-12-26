@@ -1,7 +1,7 @@
 import { cacheTag } from 'next/cache';
 import { del, list, put, type ListBlobResultBlob } from '@vercel/blob';
-import rawDefaultPortfolio from '@root/data/default-portfolio.json';
-import { portfolioSchema, type PortfolioData } from '@root/src/lib/schema';
+import rawDefaultPortfolio from '../../data/default-portfolio.json';
+import { portfolioSchema, type PortfolioData } from '@/lib/schema';
 
 export const PORTFOLIO_CACHE_TAG = 'portfolio';
 const CONFIG_PREFIX = 'config/portfolio-';
