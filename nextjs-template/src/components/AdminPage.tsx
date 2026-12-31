@@ -114,6 +114,9 @@ export function AdminPage({
   const [configured, setConfigured] = useState(true);
   const [usesEnvPassword, setUsesEnvPassword] = useState(false);
   const [blobConnected, setBlobConnected] = useState(initialBlobConnected);
+  const [blobUploadMode, setBlobUploadMode] = useState<'client' | 'server' | 'none'>(
+    initialBlobConnected ? 'client' : 'none',
+  );
 
   const [password, setPassword] = useState('');
   const [confirmPassword, setConfirmPassword] = useState('');
@@ -151,12 +154,16 @@ export function AdminPage({
           configured: boolean;
           usesEnvPassword: boolean;
           blobConnected: boolean;
+          blobUploadMode?: 'client' | 'server' | 'none';
         };
         if (!active) return;
         setAuthenticated(status.authenticated);
         setConfigured(status.configured);
         setUsesEnvPassword(status.usesEnvPassword);
         setBlobConnected(status.blobConnected);
+        if (status.blobUploadMode) {
+          setBlobUploadMode(status.blobUploadMode);
+        }
       } catch {
         if (!active) return;
         setAuthError('Could not reach admin authentication service.');
@@ -463,7 +470,7 @@ export function AdminPage({
             <AlertCircle className="w-3.5 h-3.5 text-[var(--accent-light)] shrink-0" />
             <span className="font-medium text-white">Connect Blob to save</span>
             <span className="text-[#A3A3A3] hidden sm:inline">
-              — Set BLOB_READ_WRITE_TOKEN in Vercel or .env.local to persist edits and uploads.
+              — Connect a Public Vercel Blob store (BLOB_STORE_ID + VERCEL_OIDC_TOKEN or BLOB_READ_WRITE_TOKEN) and redeploy.
             </span>
           </div>
         )}
@@ -590,6 +597,7 @@ export function AdminPage({
                   value={draft.meta.favicon}
                   placeholderUrl={DEFAULT_PLACEHOLDERS.favicon}
                   blobConnected={blobConnected}
+                  uploadMode={blobUploadMode}
                   aspect="square"
                   onChange={(favicon) =>
                     setDraft({ ...draft, meta: { ...draft.meta, favicon } })
@@ -759,6 +767,7 @@ export function AdminPage({
                   value={draft.hero.portraitImage}
                   placeholderUrl={DEFAULT_PLACEHOLDERS.heroPortrait}
                   blobConnected={blobConnected}
+                  uploadMode={blobUploadMode}
                   aspect="portrait"
                   onChange={(portraitImage) =>
                     setDraft({ ...draft, hero: { ...draft.hero, portraitImage } })
@@ -1106,6 +1115,7 @@ export function AdminPage({
                         ]
                       }
                       blobConnected={blobConnected}
+                  uploadMode={blobUploadMode}
                       onChange={(coverImage) => {
                         const next = [...draft.projectsSection.projects];
                         next[idx] = { ...project, coverImage };
@@ -1783,6 +1793,7 @@ export function AdminPage({
                   value={draft.contactSection.workspaceImage}
                   placeholderUrl={DEFAULT_PLACEHOLDERS.workspace}
                   blobConnected={blobConnected}
+                  uploadMode={blobUploadMode}
                   onChange={(workspaceImage) =>
                     setDraft({
                       ...draft,

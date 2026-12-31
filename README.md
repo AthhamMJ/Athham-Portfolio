@@ -68,16 +68,9 @@ npm run dev
 
 Visit [http://localhost:3000](http://localhost:3000) for the public portfolio and [http://localhost:3000/admin](http://localhost:3000/admin) for the editor.
 
-### 2. Syncing Seed Content & Placeholders
+### 2. Self-Contained Vercel Folder
 
-Before running `nextjs-template` standalone outside this workspace, copy the shared folders into `nextjs-template/`:
-
-```bash
-cp -r data nextjs-template/
-cp -r public nextjs-template/
-```
-
-(Or point `Root Directory` in Vercel to `nextjs-template` after copying `data/` and `public/` inside it so it deploys self-contained.)
+`nextjs-template/` is already self-contained with its own copies of `data/`, `public/`, `src/lib/`, and `src/components/`, so you can deploy it directly on Vercel by setting **Root Directory** to `nextjs-template` — no extra file copying required.
 
 ### 3. Type-Check & Build
 

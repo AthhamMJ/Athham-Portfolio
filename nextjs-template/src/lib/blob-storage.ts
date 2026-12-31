@@ -7,8 +7,24 @@ export const PORTFOLIO_CACHE_TAG = 'portfolio';
 const CONFIG_PREFIX = 'config/portfolio-';
 const KEEP_LAST_CONFIGS = 5;
 
-export function isBlobConnected(): boolean {
+export function hasReadWriteToken(): boolean {
   return Boolean(process.env.BLOB_READ_WRITE_TOKEN && process.env.BLOB_READ_WRITE_TOKEN.trim());
+}
+
+export function isBlobConnected(): boolean {
+  const hasOidc = Boolean(
+    process.env.BLOB_STORE_ID &&
+      process.env.BLOB_STORE_ID.trim() &&
+      process.env.VERCEL_OIDC_TOKEN &&
+      process.env.VERCEL_OIDC_TOKEN.trim(),
+  );
+  return hasReadWriteToken() || hasOidc;
+}
+
+export function getBlobUploadMode(): 'client' | 'server' | 'none' {
+  if (hasReadWriteToken()) return 'client';
+  if (isBlobConnected()) return 'server';
+  return 'none';
 }
 
 export function getSeedPortfolio(): PortfolioData {

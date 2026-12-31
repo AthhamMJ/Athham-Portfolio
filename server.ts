@@ -43,7 +43,16 @@ function loadSeedData(): PortfolioData {
 const SEED_DATA: PortfolioData = loadSeedData();
 
 function isBlobConfigured(): boolean {
-  return Boolean(process.env.BLOB_READ_WRITE_TOKEN && process.env.BLOB_READ_WRITE_TOKEN.trim());
+  const hasToken = Boolean(
+    process.env.BLOB_READ_WRITE_TOKEN && process.env.BLOB_READ_WRITE_TOKEN.trim(),
+  );
+  const hasOidc = Boolean(
+    process.env.BLOB_STORE_ID &&
+      process.env.BLOB_STORE_ID.trim() &&
+      process.env.VERCEL_OIDC_TOKEN &&
+      process.env.VERCEL_OIDC_TOKEN.trim(),
+  );
+  return hasToken || hasOidc;
 }
 
 function hashPassword(password: string): string {

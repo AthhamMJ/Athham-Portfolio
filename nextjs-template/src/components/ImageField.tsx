@@ -12,6 +12,7 @@ interface ImageFieldProps {
   value: string;
   placeholderUrl: string;
   blobConnected: boolean;
+  uploadMode?: 'client' | 'server' | 'none';
   onChange: (nextUrl: string) => void;
   aspect?: 'portrait' | 'landscape' | 'square';
 }
@@ -21,6 +22,7 @@ export function ImageField({
   value,
   placeholderUrl,
   blobConnected,
+  uploadMode = 'client',
   onChange,
   aspect = 'landscape',
 }: ImageFieldProps) {
@@ -58,12 +60,33 @@ export function ImageField({
 
     setUploading(true);
     try {
-      const result = await upload(file.name, file, {
-        access: 'public',
-        handleUploadUrl: '/api/upload',
-        clientPayload: JSON.stringify({ field: label }),
-      });
-      onChange(result.url);
+      if (uploadMode === 'server') {
+        if (file.size > 4.5 * 1024 * 1024) {
+          throw new Error(
+            'Images over 4.5 MB require BLOB_READ_WRITE_TOKEN for direct client uploads.',
+          );
+        }
+        const formData = new FormData();
+        formData.append('file', file);
+        const res = await fetch('/api/upload', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: { 'X-Requested-With': 'portfolio-admin' },
+          body: formData,
+        });
+        const json = (await res.json()) as { url?: string; error?: string };
+        if (!res.ok || !json.url) {
+          throw new Error(json.error || 'Upload failed.');
+        }
+        onChange(json.url);
+      } else {
+        const result = await upload(file.name, file, {
+          access: 'public',
+          handleUploadUrl: '/api/upload',
+          clientPayload: JSON.stringify({ field: label }),
+        });
+        onChange(result.url);
+      }
       setMessage({ type: 'info', text: 'Uploaded. Click Save to publish changes.' });
     } catch (err) {
       setMessage({

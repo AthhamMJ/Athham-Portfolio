@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { isAdminPasswordConfigured, isRequestAuthenticated } from '@/lib/auth';
-import { isBlobConnected } from '@/lib/blob-storage';
+import { getBlobUploadMode, isBlobConnected } from '@/lib/blob-storage';
 
 export async function GET() {
   const authenticated = await isRequestAuthenticated();
@@ -11,6 +11,7 @@ export async function GET() {
       configured,
       usesEnvPassword: configured,
       blobConnected: isBlobConnected(),
+      blobUploadMode: getBlobUploadMode(),
     },
     { headers: { 'Cache-Control': 'no-store' } },
   );

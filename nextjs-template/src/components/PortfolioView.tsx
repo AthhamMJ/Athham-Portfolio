@@ -149,7 +149,7 @@ export function PortfolioView({
             className="pointer-events-none absolute inset-0 accent-radial-glow"
           />
 
-          <div className="relative mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12 pt-10 sm:pt-14 lg:pt-16 pb-12 lg:pb-16 min-h-[640px] lg:min-h-[760px] flex flex-col justify-between">
+          <div className="relative mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12 pt-8 sm:pt-12 lg:pt-16 pb-12 lg:pb-16 min-h-0 lg:min-h-[760px] flex flex-col justify-between">
             {/* Giant edge-to-edge background display word */}
             <div
               aria-hidden="true"
@@ -160,8 +160,8 @@ export function PortfolioView({
               </span>
             </div>
 
-            {/* Cutout portrait overlapping giant word and fading into #0A0A0A */}
-            <div className="pointer-events-none absolute inset-x-0 bottom-0 flex justify-center z-10 h-[340px] sm:h-[460px] lg:h-[620px]">
+            {/* Cutout portrait: positioned upward on mobile/tablet so cards never cover the person; bottom-anchored in center column on desktop */}
+            <div className="pointer-events-none relative mx-auto -mb-14 sm:-mb-20 flex justify-center z-10 h-[320px] sm:h-[420px] lg:m-0 lg:absolute lg:inset-x-0 lg:bottom-0 lg:h-[620px]">
               {!portraitFailed ? (
                 <img
                   src={sanitizeImageSrc(
@@ -182,12 +182,12 @@ export function PortfolioView({
               {/* Bottom gradient seam directly into #0A0A0A */}
               <div
                 aria-hidden="true"
-                className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/80 to-transparent"
+                className="absolute inset-x-0 bottom-0 h-28 sm:h-32 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/80 to-transparent"
               />
             </div>
 
             {/* Foreground Grid: Left Editorial Intro | Center Space for Portrait | Right Callout + 3 KPI Stats */}
-            <div className="relative z-20 mt-28 sm:mt-40 lg:mt-48 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-end">
+            <div className="relative z-20 mt-0 lg:mt-48 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-end">
               {/* Left Column */}
               <div className="lg:col-span-5 space-y-4">
                 <p className="text-sm sm:text-base font-medium text-[var(--accent-light)]">
